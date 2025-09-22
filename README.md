@@ -1,6 +1,6 @@
 # Store Accountant - نظام محاسبة للمتاجر
 
-## English Introduction for Searchability
+## English Introduction 
 
 Store Accountant is a comprehensive inventory and sales management system designed for Arabic-speaking users, particularly tailored for Iraqi businesses. The application provides a complete solution for managing products, customers, sales, and inventory with a modern, responsive interface that supports right-to-left (RTL) Arabic layout.
 
@@ -204,3 +204,4 @@ StoreAccountant/
 ---
 
 **تم تطويره بـ ❤️ لخدمة المتاجر العراقية**
+

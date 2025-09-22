@@ -1,0 +1,32 @@
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
+namespace StoreAccountant.Models
+{
+    public class PurchaseItem
+    {
+        [Key]
+        public int PurchaseItemId { get; set; }
+        
+        public int PurchaseId { get; set; }
+        
+        public int ProductId { get; set; }
+        
+        public int OrderedQuantity { get; set; }
+        
+        public int ReceivedQuantity { get; set; } = 0;
+        
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal UnitPrice { get; set; }
+        
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal DiscountAmount { get; set; } = 0;
+        
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal TotalAmount { get; set; }
+        
+        // Navigation properties
+        public Purchase Purchase { get; set; }
+        public Product Product { get; set; }
+    }
+}
